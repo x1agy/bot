@@ -1,0 +1,22 @@
+{
+  "name": "bot",
+  "packageManager": "yarn@4.11.0",
+  "scripts": {
+    "build": "tsc",
+    "dev": "nodemon --watch 'src/**/*.ts' --exec 'ts-node' ./src/index.ts",
+    "start": "node ./dist/index.js"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "@yarnpkg/pnpify": "^4.1.6",
+    "eslint": "^9.39.1",
+    "nodemon": "^3.1.11",
+    "prettier": "^3.6.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "telegraf": "^4.16.3"
+  }
+}
